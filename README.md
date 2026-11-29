@@ -24,7 +24,7 @@ This repository documents a Diploma (3rd-year) embedded AI project built to addr
 
 | Initial Prototype | Circuit Soldering & Hardware Integration |
 | :---: | :---: |
-| ![First Prototype](First_prototype.jpeg) | ![Soldering Stage](Soldering.jpeg) |
+| ![First Prototype](First_Prototype.jpeg) | ![Soldering Stage](Soldering.jpeg) |
 
 ## System Architecture
 
@@ -62,7 +62,7 @@ This repository documents a Diploma (3rd-year) embedded AI project built to addr
 ## Repository Structure
 
     Sign-Language-Translator-Using-AI/
-    ├── First_prototype.jpeg   # Early breadboard / proof-of-concept build
+    ├── First_Prototype.jpeg   # Early breadboard / proof-of-concept build
     ├── Soldering.jpeg         # Perfboard soldering and wiring stage
     ├── Last_Prototype.jpeg    # Final assembled Smart Glove prototype
     └── README.md              # Hardware specifications, BOM, and project documentation
